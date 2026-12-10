@@ -25,10 +25,6 @@ Engineered for operational precision and full local control: every HTTP/HTTPS co
 ### 1. Live Interception & Tampering
 Halt outbound and inbound HTTP/HTTPS requests before they leave your machine. Inspect and modify query parameters, authentication headers, and payloads on the fly using bidirectional **Raw**, **Pretty**, **Headers**, and **Hex dump** views, with **Active Intercept** queue indicators and single-click *Forward All*.
 
-<p align="center">
-  <img src="https://exploitfinder.com/assets/reqon-intercept.webp" alt="REQON Live HTTP/HTTPS Interception & Tampering" width="100%">
-</p>
-
 ### 2. Deterministic OS Process Attribution (PID)
 Stop guessing which background binary or service triggered a network call. REQON directly correlates socket states with OS process tables, tagging every packet with **PID**, **executable name**, and **parent path** (e.g., `chrome.exe`, `msedgewebview2.exe`), paired with Burp-parity dynamic MIME filtering (`API`, `HTML`, `JS`, `JSON`, `XML`, `CSS`, `IMG`) and calibrated HTTP status pills.
 
