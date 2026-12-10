@@ -13,8 +13,9 @@
 - **Homepage:** [exploitfinder.com](https://exploitfinder.com)
 
 <p align="center">
-  <img src="https://exploitfinder.com/assets/reqon-hero.webp" alt="REQON Desktop Suite — Overview" width="100%">
+  <img src="https://exploitfinder.com/assets/reqon-hero.webp?v=2" alt="REQON Desktop Suite — Overview" width="100%">
 </p>
+
 
 ---
 
