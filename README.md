@@ -12,6 +12,9 @@
 - **Official Product Page & Downloads:** [exploitfinder.com/en/reqon.html](https://exploitfinder.com/en/reqon.html)
 - **Homepage:** [exploitfinder.com](https://exploitfinder.com)
 
+<img width="1372" height="956" alt="reqon" src="https://github.com/user-attachments/assets/f6ec387d-7452-4cf9-9728-7a4953f41b34" />
+
+
 <p align="center">
   <img src="https://exploitfinder.com/assets/reqon-hero.webp?v=2" alt="REQON Desktop Suite — Overview" width="100%">
 </p>
