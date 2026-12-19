@@ -12,6 +12,10 @@
 - **Official Product Page & Downloads:** [exploitfinder.com/en/reqon.html](https://exploitfinder.com/en/reqon.html)
 - **Homepage:** [exploitfinder.com](https://exploitfinder.com)
 
+#### OWASP Report Demo
+[REQON_OWASP-2021_pentest-ground.com_2026-12-19.pdf](https://github.com/user-attachments/files/36599233/REQON_OWASP-2021_pentest-ground.com_2026-12-19.pdf)
+
+
 <img width="1372" height="956" alt="reqon" src="https://github.com/user-attachments/assets/f6ec387d-7452-4cf9-9728-7a4953f41b34" />
 
 
@@ -60,9 +64,5 @@ Download the latest native **v1.1.0** release from [GitHub Releases](https://git
 wget https://github.com/mzguardit/reqon/releases/download/v1.1.0/reqon_1.1.0_amd64.deb
 sudo apt update
 sudo apt install -y ./reqon_1.1.0_amd64.deb
-
-#### OWASP Report Demo
-[REQON_OWASP-2021_pentest-ground.com_2026-12-19.pdf](https://github.com/user-attachments/files/36599233/REQON_OWASP-2021_pentest-ground.com_2026-12-19.pdf)
-
 
 
