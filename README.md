@@ -40,9 +40,8 @@ Zero-impact real-time passive inspection engine: automatically detects exposed b
 ### 5. Local Agentic Security Research
 Multi-agent orchestration engine running locally on your desktop (connecting to local LLMs or custom API keys, with optimized LLM prefix caching). Agents map attack surfaces, formulate targeted hypotheses (IDOR/BOLA, SQLi, business logic flaws), and validate findings strictly within your authorized scope via reproducible deterministic proofs.
 
-<p align="center">
-  <img src="https://exploitfinder.com/assets/reqon-agentic-flow.webp" alt="REQON Local Agentic Security Research Flow" width="100%">
-</p>
+<img width="1372" height="956" alt="AI-PENTESTING" src="https://github.com/user-attachments/assets/3eb0c868-db7c-4c63-958f-d0bbdc29a40e" />
+
 
 ### 6. 100% Local & Zero Telemetry
 - **Offline-First Storage:** All sessions, traffic logs, and payloads reside exclusively in a local **SQLite** database on your machine.
