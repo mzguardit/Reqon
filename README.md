@@ -33,9 +33,8 @@ Dispatch payload permutations through the built-in **Repeater** and **Fuzzer** u
 ### 4. Passive Scanner & YARA Signatures
 Zero-impact real-time passive inspection engine: automatically detects exposed bearer tokens, leaked cloud API keys (**AWS**, **GCP**, **Azure**), PII leaks, and **OWASP Top 10** security findings.
 
-<p align="center">
-  <img src="https://exploitfinder.com/assets/reqon-vulnerability-scanner.webp" alt="REQON Passive Vulnerability Scanner & YARA Signatures" width="100%">
-</p>
+<img width="1372" height="956" alt="{C91FDCA5-C054-4C95-AC63-2F3E1946257D}" src="https://github.com/user-attachments/assets/a21af9f3-a74d-4dae-9dfb-b9d4a86b0f50" />
+
 
 ### 5. Local Agentic Security Research
 Multi-agent orchestration engine running locally on your desktop (connecting to local LLMs or custom API keys, with optimized LLM prefix caching). Agents map attack surfaces, formulate targeted hypotheses (IDOR/BOLA, SQLi, business logic flaws), and validate findings strictly within your authorized scope via reproducible deterministic proofs.
@@ -61,3 +60,9 @@ Download the latest native **v1.1.0** release from [GitHub Releases](https://git
 wget https://github.com/mzguardit/reqon/releases/download/v1.1.0/reqon_1.1.0_amd64.deb
 sudo apt update
 sudo apt install -y ./reqon_1.1.0_amd64.deb
+
+#### OWASP Report Demo
+[REQON_OWASP-2021_pentest-ground.com_2026-12-19.pdf](https://github.com/user-attachments/files/36599233/REQON_OWASP-2021_pentest-ground.com_2026-12-19.pdf)
+
+
+
