@@ -31,7 +31,7 @@ Halt outbound and inbound HTTP/HTTPS and WebSocket traffic in real time. Inspect
 Stop guessing which background binary or service triggered a network call. REQON correlates socket states directly with OS process tables, tagging every flow with **PID**, **executable name**, and **parent path** (e.g., `chrome.exe`, `msedgewebview2.exe`), alongside dynamic MIME filtering (`API`, `HTML`, `JS`, `JSON`, `XML`, `CSS`, `IMG`) and calibrated HTTP status indicators.
 
 ### 3. Targeted Fuzzing, Repeater & Sequencer
-Craft and replay requests with **Repeater**, automate payload permutations with **Fuzzer** (injection markers, response variance, and anomaly detection), and evaluate token randomness with **Sequencer** — plus built-in **Interactsh** OOB callbacks, **Plugins**, and **Workflows**.
+Craft and replay requests with **Repeater**, automate payload permutations with **Fuzzer** (injection markers, response variance, and anomaly detection), and evaluate token randomness with **Sequencer**, plus built-in **Interactsh** OOB callbacks, **Plugins**, and **Workflows**.
 
 ### 4. Passive & Active Scanner (YARA / OWASP / Nuclei)
 Real-time passive inspection detects exposed bearer tokens, leaked cloud credentials (**AWS**, **GCP**, **Azure**), PII exposure, and **OWASP Top 10** issues without touching target availability, complemented by integrated active checks and Nuclei templates.
@@ -51,78 +51,3 @@ Proof-driven multi-agent orchestration for both **Web/API** and **Mobile (OWASP 
 - **Client-Ready Reporting:** Export verified findings and reproducible evidence to **PDF**, **HTML**, or **Markdown**.
 
 <img width="1372" height="956" alt="AI-PENTESTING" src="https://github.com/user-attachments/assets/3eb0c868-db7c-4c63-958f-d0bbdc29a40e" />
-
-### 7. Local-First Privacy & Zero Traffic Telemetry
-- **Offline-First Storage:** All captured traffic, projects, mobile artifacts, and findings stay exclusively in local **SQLite** databases on your workstation.
-- **Zero Traffic Telemetry:** REQON never uploads captured HTTP requests, payloads, source code, or findings to any external REQON server. AI requests go directly from your machine to the LLM provider you configure (**Bring Your Own Key** or local model).
-- **Signed & Verifiable Binaries:** Native Rust/Tauri desktop performance — Windows installers are **Authenticode signed** (`CN=Open Source Developer Vincenzo Chieppa`), and all releases include verified `SHA256SUMS.txt`.
-
----
-
-## Editions & Licensing
-
-REQON's core manual proxy and inspection suite is **Free forever**. Advanced autonomous AI modules, dynamic Mobile Lab orchestration, and client report export include a **14-day free trial** (email-verified OTP) and optional **Pro / Enterprise** licenses — verified natively in Rust via Ed25519 signatures.
-
-| Capability | Free Forever | 14-Day Trial | Pro (`1 PC` · €99/yr) | Enterprise (`5 PCs` · €499/yr) |
-|---|:---:|:---:|:---:|:---:|
-| Native Go MITM Proxy, PID Attribution, HTTPQL, WebSockets | ✅ | ✅ | ✅ | ✅ |
-| Repeater, Sequencer, Fuzzer, Passive/Active Scanner, YARA, Nuclei, Interactsh | ✅ | ✅ | ✅ | ✅ |
-| Mobile Static Viewer (Upload, Stage 0 Triage, JADX, Search) | ✅ | ✅ | ✅ | ✅ |
-| Full read access to all saved projects & historical findings | ✅ | ✅ | ✅ | ✅ |
-| Autonomous AI Pentest & AI Chat (BYOK / Local LLM) | — | ✅ | ✅ | ✅ |
-| Mobile Security Lab Dynamic (Multi-Emulator, Frida, Native `.so` r2ghidra, Mobile AI) | — | ✅ | ✅ | ✅ |
-| Client Report Export (PDF / HTML / Markdown) | — | ✅ | ✅ | ✅ |
-| 1-Click PC Transfer (`Deactivate PC`) | — | — | ✅ | ✅ |
-| Extended Offline / Air-Gapped Signed Lease (up to 90 days) | — | — | — | ✅ |
-
-> Activate your 14-day free trial or upgrade anytime inside the app under **Settings → License & Trial**.
-
----
-
-## Installation
-
-Download the latest **v3.0.1** release from [GitHub Releases](https://github.com/mzguardit/reqon/releases) or [exploitfinder.com/en/reqon.html](https://exploitfinder.com/en/reqon.html).
-
-### Windows (x64) — Authenticode Signed Installer
-
-1. Download **`REQON-V2-3.0.1-Setup-x64.exe`** from [GitHub Releases](https://github.com/mzguardit/reqon/releases/tag/v3.0.1).
-2. *(Optional)* Verify the digital signature and SHA-256 checksum in PowerShell:
-```powershell
-Get-AuthenticodeSignature .\REQON-V2-3.0.1-Setup-x64.exe
-Get-FileHash .\REQON-V2-3.0.1-Setup-x64.exe -Algorithm SHA256
-```
-3. Run the installer and launch **REQON**.
-
-### Linux (Ubuntu / Debian / WSL2 — x64)
-
-#### Option 1: Debian / Ubuntu (`.deb` package) — Recommended
-```bash
-wget https://github.com/mzguardit/reqon/releases/download/v3.0.1/REQON-V2-3.0.1-amd64.deb
-sudo apt update
-sudo apt install -y ./REQON-V2-3.0.1-amd64.deb
-```
-
-#### Option 2: Portable `AppImage` (Any x64 Linux distro)
-```bash
-wget https://github.com/mzguardit/reqon/releases/download/v3.0.1/REQON-V2-3.0.1-x86_64.AppImage
-chmod +x REQON-V2-3.0.1-x86_64.AppImage
-./REQON-V2-3.0.1-x86_64.AppImage
-```
-
-### Verify Release Checksums (`v3.0.1`)
-```bash
-wget https://github.com/mzguardit/reqon/releases/download/v3.0.1/SHA256SUMS.txt
-sha256sum -c SHA256SUMS.txt
-```
-
-```text
-c41903b75fd1cc31b6f0504480d20b42129f9ab293668ed73fd3737124437b06  REQON-V2-3.0.1-Setup-x64.exe
-b6047d71c74642f4586e9189fff2f18eedb2ef2da577fc12d9cdd390f47341bd  REQON-V2-3.0.1-amd64.deb
-ecc3ddfe88875da671dba6c38d4e5524088ceeaee2c3398c7908b5d5d40c6e6f  REQON-V2-3.0.1-x86_64.AppImage
-```
-
----
-
-## Disclaimer
-
-REQON is built strictly for **authorized security testing**, defensive AppSec engineering, mobile reverse engineering, and bug bounty research. Users are solely responsible for ensuring they have explicit authorization before testing any system, network, or application.
